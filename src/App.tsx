@@ -8,6 +8,8 @@ import PackagesSection from './components/database/PackagesSection';
 import TriggersSection from './components/database/TriggersSection';
 import ViewsSection from './components/database/ViewsSection';
 import { packages, triggers, views } from './data/packagesTriggersViews';
+import QRCodeFooter from './components/common/QRCodeFooter';
+// Note: no sections.css import — styles live in index.css
 
 function App() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -71,6 +73,8 @@ function App() {
           >
             View Full Interactive ERD →
           </a>
+
+          <QRCodeFooter />
         </footer>
       </div>
     </div>
